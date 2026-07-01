@@ -1,0 +1,11 @@
+{
+  "id": "Sts2MapLegendCount",
+  "name": "StS2 Map Legend Count",
+  "author": "inggom",
+  "description": "맵 범례(legend)의 각 아이콘 옆에 현재 막(act) 맵에 그 방 종류가 몇 개 있는지 개수를 표시합니다 (예: 적 ×6, 엘리트 ×2). 보스/시작점은 범례에 없어 제외됩니다. 방의 실제 내용/RNG/멀티플레이 동기화는 건드리지 않는 본인 화면 전용 시각 표시입니다. STS2_LEGEND_COUNT_DISABLED=1 로 비활성화 가능.",
+  "version": "v0.1.0",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}
